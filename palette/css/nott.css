@@ -1,0 +1,147 @@
+/*
+ * NOTT theme 0.1.0, https://nottlab.org/theme
+ * Built by scripts/build.mjs from palette/palette.json. Edit the source, not this file.
+ * MIT licence. Copyright (c) 2026 NOTT.
+ */
+
+/* Nótt is the default. Dagr follows a light system setting unless data-theme is set. */
+:root,
+[data-theme="nott"] {
+  color-scheme: dark;
+  --nott-night: #000000;
+  --nott-base: #151517;
+  --nott-raised: #1E1E21;
+  --nott-line: #2B2B2F;
+  --nott-selection: #37324E;
+  --nott-muted: #686870;
+  --nott-fg: #ECECF0;
+  --nott-fg2: #BABAC0;
+  --nott-comment: #828FA1;
+  --nott-rose: #FD86A6;
+  --nott-red: #FD7D55;
+  --nott-orange: #FDA66F;
+  --nott-yellow: #F6D768;
+  --nott-emerald: #71E5AC;
+  --nott-cyan: #61EDED;
+  --nott-blue: #99C1FD;
+  --nott-violet: #9E95FC;
+  --nott-core: #F43F5E;
+  --nott-core-fill: #DF274E;
+  --nott-success: #7DD3A8;
+  --nott-success-text: #7DD3A8;
+  --nott-warning: #F0C36A;
+  --nott-warning-text: #F0C36A;
+  --nott-danger: #FF8A8A;
+  --nott-danger-text: #FF8A8A;
+  --nott-focus: #BABAC0;
+  --nott-ansi-0: #2B2B2F;
+  --nott-ansi-1: #FD7D55;
+  --nott-ansi-2: #71E5AC;
+  --nott-ansi-3: #F6D768;
+  --nott-ansi-4: #99C1FD;
+  --nott-ansi-5: #FD86A6;
+  --nott-ansi-6: #61EDED;
+  --nott-ansi-7: #ECECF0;
+  --nott-ansi-8: #828FA1;
+  --nott-ansi-9: #FD9C7E;
+  --nott-ansi-10: #7DF9BC;
+  --nott-ansi-11: #FEEBA7;
+  --nott-ansi-12: #B6D3FE;
+  --nott-ansi-13: #FDA5BA;
+  --nott-ansi-14: #7DFEFE;
+  --nott-ansi-15: #FFFFFF;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) {
+    color-scheme: light;
+    --nott-night: #F3F3F6;
+    --nott-base: #FFFFFF;
+    --nott-raised: #F9F9FA;
+    --nott-line: #DFDFE3;
+    --nott-selection: #E0DBFC;
+    --nott-muted: #888890;
+    --nott-fg: #17171B;
+    --nott-fg2: #4F4F55;
+    --nott-comment: #5B697B;
+    --nott-rose: #BC1F4F;
+    --nott-red: #D33E0D;
+    --nott-orange: #954808;
+    --nott-yellow: #8E6C0B;
+    --nott-emerald: #0D7C59;
+    --nott-cyan: #137C96;
+    --nott-blue: #3764CD;
+    --nott-violet: #793CBB;
+    --nott-core: #F43F5E;
+    --nott-core-fill: #DF274E;
+    --nott-success: #3F8F6B;
+    --nott-success-text: #2F7A57;
+    --nott-warning: #A87F2E;
+    --nott-warning-text: #8A6820;
+    --nott-danger: #C0504F;
+    --nott-danger-text: #C0504F;
+    --nott-focus: #4F4F55;
+    --nott-ansi-0: #DFDFE3;
+    --nott-ansi-1: #D33E0D;
+    --nott-ansi-2: #0D7C59;
+    --nott-ansi-3: #8E6C0B;
+    --nott-ansi-4: #3764CD;
+    --nott-ansi-5: #BC1F4F;
+    --nott-ansi-6: #137C96;
+    --nott-ansi-7: #17171B;
+    --nott-ansi-8: #5B697B;
+    --nott-ansi-9: #B73509;
+    --nott-ansi-10: #09684B;
+    --nott-ansi-11: #795C08;
+    --nott-ansi-12: #2450BD;
+    --nott-ansi-13: #A20A41;
+    --nott-ansi-14: #0A6A80;
+    --nott-ansi-15: #000000;
+  }
+}
+
+[data-theme="dagr"] {
+  color-scheme: light;
+  --nott-night: #F3F3F6;
+  --nott-base: #FFFFFF;
+  --nott-raised: #F9F9FA;
+  --nott-line: #DFDFE3;
+  --nott-selection: #E0DBFC;
+  --nott-muted: #888890;
+  --nott-fg: #17171B;
+  --nott-fg2: #4F4F55;
+  --nott-comment: #5B697B;
+  --nott-rose: #BC1F4F;
+  --nott-red: #D33E0D;
+  --nott-orange: #954808;
+  --nott-yellow: #8E6C0B;
+  --nott-emerald: #0D7C59;
+  --nott-cyan: #137C96;
+  --nott-blue: #3764CD;
+  --nott-violet: #793CBB;
+  --nott-core: #F43F5E;
+  --nott-core-fill: #DF274E;
+  --nott-success: #3F8F6B;
+  --nott-success-text: #2F7A57;
+  --nott-warning: #A87F2E;
+  --nott-warning-text: #8A6820;
+  --nott-danger: #C0504F;
+  --nott-danger-text: #C0504F;
+  --nott-focus: #4F4F55;
+  --nott-ansi-0: #DFDFE3;
+  --nott-ansi-1: #D33E0D;
+  --nott-ansi-2: #0D7C59;
+  --nott-ansi-3: #8E6C0B;
+  --nott-ansi-4: #3764CD;
+  --nott-ansi-5: #BC1F4F;
+  --nott-ansi-6: #137C96;
+  --nott-ansi-7: #17171B;
+  --nott-ansi-8: #5B697B;
+  --nott-ansi-9: #B73509;
+  --nott-ansi-10: #09684B;
+  --nott-ansi-11: #795C08;
+  --nott-ansi-12: #2450BD;
+  --nott-ansi-13: #A20A41;
+  --nott-ansi-14: #0A6A80;
+  --nott-ansi-15: #000000;
+}

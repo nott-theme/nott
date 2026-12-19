@@ -1,0 +1,124 @@
+// NOTT theme 0.1.0, https://nottlab.org/theme
+// Built by scripts/build.mjs from palette/palette.json. Edit the source, not this file.
+// MIT licence. Copyright (c) 2026 NOTT.
+
+// Nótt
+$nott-night: #000000;
+$nott-base: #151517;
+$nott-raised: #1E1E21;
+$nott-line: #2B2B2F;
+$nott-selection: #37324E;
+$nott-muted: #686870;
+$nott-fg: #ECECF0;
+$nott-fg2: #BABAC0;
+$nott-comment: #828FA1;
+$nott-rose: #FD86A6;
+$nott-red: #FD7D55;
+$nott-orange: #FDA66F;
+$nott-yellow: #F6D768;
+$nott-emerald: #71E5AC;
+$nott-cyan: #61EDED;
+$nott-blue: #99C1FD;
+$nott-violet: #9E95FC;
+$nott-core: #F43F5E;
+$nott-core-fill: #DF274E;
+$nott-success: #7DD3A8;
+$nott-success-text: #7DD3A8;
+$nott-warning: #F0C36A;
+$nott-warning-text: #F0C36A;
+$nott-danger: #FF8A8A;
+$nott-danger-text: #FF8A8A;
+$nott-focus: #BABAC0;
+$nott-ansi: (#2B2B2F, #FD7D55, #71E5AC, #F6D768, #99C1FD, #FD86A6, #61EDED, #ECECF0, #828FA1, #FD9C7E, #7DF9BC, #FEEBA7, #B6D3FE, #FDA5BA, #7DFEFE, #FFFFFF);
+
+$nott: (
+  "night": $nott-night,
+  "base": $nott-base,
+  "raised": $nott-raised,
+  "line": $nott-line,
+  "selection": $nott-selection,
+  "muted": $nott-muted,
+  "fg": $nott-fg,
+  "fg2": $nott-fg2,
+  "comment": $nott-comment,
+  "rose": $nott-rose,
+  "red": $nott-red,
+  "orange": $nott-orange,
+  "yellow": $nott-yellow,
+  "emerald": $nott-emerald,
+  "cyan": $nott-cyan,
+  "blue": $nott-blue,
+  "violet": $nott-violet,
+  "core": $nott-core,
+  "core-fill": $nott-core-fill,
+  "success": $nott-success,
+  "success-text": $nott-success-text,
+  "warning": $nott-warning,
+  "warning-text": $nott-warning-text,
+  "danger": $nott-danger,
+  "danger-text": $nott-danger-text,
+  "focus": $nott-focus,
+);
+
+// Dagr
+$dagr-night: #F3F3F6;
+$dagr-base: #FFFFFF;
+$dagr-raised: #F9F9FA;
+$dagr-line: #DFDFE3;
+$dagr-selection: #E0DBFC;
+$dagr-muted: #888890;
+$dagr-fg: #17171B;
+$dagr-fg2: #4F4F55;
+$dagr-comment: #5B697B;
+$dagr-rose: #BC1F4F;
+$dagr-red: #D33E0D;
+$dagr-orange: #954808;
+$dagr-yellow: #8E6C0B;
+$dagr-emerald: #0D7C59;
+$dagr-cyan: #137C96;
+$dagr-blue: #3764CD;
+$dagr-violet: #793CBB;
+$dagr-core: #F43F5E;
+$dagr-core-fill: #DF274E;
+$dagr-success: #3F8F6B;
+$dagr-success-text: #2F7A57;
+$dagr-warning: #A87F2E;
+$dagr-warning-text: #8A6820;
+$dagr-danger: #C0504F;
+$dagr-danger-text: #C0504F;
+$dagr-focus: #4F4F55;
+$dagr-ansi: (#DFDFE3, #D33E0D, #0D7C59, #8E6C0B, #3764CD, #BC1F4F, #137C96, #17171B, #5B697B, #B73509, #09684B, #795C08, #2450BD, #A20A41, #0A6A80, #000000);
+
+$dagr: (
+  "night": $dagr-night,
+  "base": $dagr-base,
+  "raised": $dagr-raised,
+  "line": $dagr-line,
+  "selection": $dagr-selection,
+  "muted": $dagr-muted,
+  "fg": $dagr-fg,
+  "fg2": $dagr-fg2,
+  "comment": $dagr-comment,
+  "rose": $dagr-rose,
+  "red": $dagr-red,
+  "orange": $dagr-orange,
+  "yellow": $dagr-yellow,
+  "emerald": $dagr-emerald,
+  "cyan": $dagr-cyan,
+  "blue": $dagr-blue,
+  "violet": $dagr-violet,
+  "core": $dagr-core,
+  "core-fill": $dagr-core-fill,
+  "success": $dagr-success,
+  "success-text": $dagr-success-text,
+  "warning": $dagr-warning,
+  "warning-text": $dagr-warning-text,
+  "danger": $dagr-danger,
+  "danger-text": $dagr-danger-text,
+  "focus": $dagr-focus,
+);
+
+$nott-theme: (
+  "nott": $nott,
+  "dagr": $dagr,
+);

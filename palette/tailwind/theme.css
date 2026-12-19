@@ -1,0 +1,62 @@
+/*
+ * NOTT theme 0.1.0, https://nottlab.org/theme
+ * Built by scripts/build.mjs from palette/palette.json. Edit the source, not this file.
+ * MIT licence. Copyright (c) 2026 NOTT.
+ */
+
+/* Tailwind CSS 4: @import this file after tailwindcss. Classes read text-nott-rose, bg-dagr-base. */
+@theme {
+  --color-nott-night: #000000;
+  --color-nott-base: #151517;
+  --color-nott-raised: #1E1E21;
+  --color-nott-line: #2B2B2F;
+  --color-nott-selection: #37324E;
+  --color-nott-muted: #686870;
+  --color-nott-fg: #ECECF0;
+  --color-nott-fg2: #BABAC0;
+  --color-nott-comment: #828FA1;
+  --color-nott-rose: #FD86A6;
+  --color-nott-red: #FD7D55;
+  --color-nott-orange: #FDA66F;
+  --color-nott-yellow: #F6D768;
+  --color-nott-emerald: #71E5AC;
+  --color-nott-cyan: #61EDED;
+  --color-nott-blue: #99C1FD;
+  --color-nott-violet: #9E95FC;
+  --color-nott-core: #F43F5E;
+  --color-nott-core-fill: #DF274E;
+  --color-nott-success: #7DD3A8;
+  --color-nott-success-text: #7DD3A8;
+  --color-nott-warning: #F0C36A;
+  --color-nott-warning-text: #F0C36A;
+  --color-nott-danger: #FF8A8A;
+  --color-nott-danger-text: #FF8A8A;
+  --color-nott-focus: #BABAC0;
+
+  --color-dagr-night: #F3F3F6;
+  --color-dagr-base: #FFFFFF;
+  --color-dagr-raised: #F9F9FA;
+  --color-dagr-line: #DFDFE3;
+  --color-dagr-selection: #E0DBFC;
+  --color-dagr-muted: #888890;
+  --color-dagr-fg: #17171B;
+  --color-dagr-fg2: #4F4F55;
+  --color-dagr-comment: #5B697B;
+  --color-dagr-rose: #BC1F4F;
+  --color-dagr-red: #D33E0D;
+  --color-dagr-orange: #954808;
+  --color-dagr-yellow: #8E6C0B;
+  --color-dagr-emerald: #0D7C59;
+  --color-dagr-cyan: #137C96;
+  --color-dagr-blue: #3764CD;
+  --color-dagr-violet: #793CBB;
+  --color-dagr-core: #F43F5E;
+  --color-dagr-core-fill: #DF274E;
+  --color-dagr-success: #3F8F6B;
+  --color-dagr-success-text: #2F7A57;
+  --color-dagr-warning: #A87F2E;
+  --color-dagr-warning-text: #8A6820;
+  --color-dagr-danger: #C0504F;
+  --color-dagr-danger-text: #C0504F;
+  --color-dagr-focus: #4F4F55;
+}

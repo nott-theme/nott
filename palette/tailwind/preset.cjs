@@ -1,0 +1,70 @@
+// NOTT theme 0.1.0, https://nottlab.org/theme
+// Built by scripts/build.mjs from palette/palette.json. Edit the source, not this file.
+// MIT licence. Copyright (c) 2026 NOTT.
+
+// Tailwind CSS 3: add to presets in tailwind.config.js. Classes read text-nott-rose, bg-dagr-base.
+
+module.exports = {
+  theme: {
+    extend: {
+      colors: {
+        nott: {
+          night: '#000000',
+          base: '#151517',
+          raised: '#1E1E21',
+          line: '#2B2B2F',
+          selection: '#37324E',
+          muted: '#686870',
+          fg: '#ECECF0',
+          fg2: '#BABAC0',
+          comment: '#828FA1',
+          rose: '#FD86A6',
+          red: '#FD7D55',
+          orange: '#FDA66F',
+          yellow: '#F6D768',
+          emerald: '#71E5AC',
+          cyan: '#61EDED',
+          blue: '#99C1FD',
+          violet: '#9E95FC',
+          core: '#F43F5E',
+          'core-fill': '#DF274E',
+          success: '#7DD3A8',
+          'success-text': '#7DD3A8',
+          warning: '#F0C36A',
+          'warning-text': '#F0C36A',
+          danger: '#FF8A8A',
+          'danger-text': '#FF8A8A',
+          focus: '#BABAC0',
+        },
+        dagr: {
+          night: '#F3F3F6',
+          base: '#FFFFFF',
+          raised: '#F9F9FA',
+          line: '#DFDFE3',
+          selection: '#E0DBFC',
+          muted: '#888890',
+          fg: '#17171B',
+          fg2: '#4F4F55',
+          comment: '#5B697B',
+          rose: '#BC1F4F',
+          red: '#D33E0D',
+          orange: '#954808',
+          yellow: '#8E6C0B',
+          emerald: '#0D7C59',
+          cyan: '#137C96',
+          blue: '#3764CD',
+          violet: '#793CBB',
+          core: '#F43F5E',
+          'core-fill': '#DF274E',
+          success: '#3F8F6B',
+          'success-text': '#2F7A57',
+          warning: '#A87F2E',
+          'warning-text': '#8A6820',
+          danger: '#C0504F',
+          'danger-text': '#C0504F',
+          focus: '#4F4F55',
+        },
+      },
+    },
+  },
+};

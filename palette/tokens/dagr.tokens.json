@@ -1,0 +1,506 @@
+{
+  "$description": "NOTT theme 0.1.0, Dagr (light). https://nottlab.org/theme",
+  "dagr": {
+    "$type": "color",
+    "ui": {
+      "night": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9529,
+            0.9529,
+            0.9647
+          ],
+          "hex": "#f3f3f6"
+        },
+        "$description": "Title bar, sidebars, panels and the frame around the editor."
+      },
+      "base": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "hex": "#ffffff"
+        },
+        "$description": "Editor and terminal background. Every contrast figure in this spec is measured on it."
+      },
+      "raised": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9765,
+            0.9765,
+            0.9804
+          ],
+          "hex": "#f9f9fa"
+        },
+        "$description": "Current line, hover, popovers, menus and widgets."
+      },
+      "line": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8745,
+            0.8745,
+            0.8902
+          ],
+          "hex": "#dfdfe3"
+        },
+        "$description": "Dividers and indent guides, where an app needs one. ANSI black."
+      },
+      "selection": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8784,
+            0.8588,
+            0.9882
+          ],
+          "hex": "#e0dbfc"
+        },
+        "$description": "Selected text, search matches and other occurrences of the word under the caret."
+      },
+      "muted": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5333,
+            0.5333,
+            0.5647
+          ],
+          "hex": "#888890"
+        },
+        "$description": "Line numbers, whitespace markers and ignored files. Never for text that has to be read."
+      }
+    },
+    "text": {
+      "fg": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0902,
+            0.0902,
+            0.1059
+          ],
+          "hex": "#17171b"
+        },
+        "$description": "Variables, properties, operators, punctuation and any token without a rule."
+      },
+      "fg2": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3098,
+            0.3098,
+            0.3333
+          ],
+          "hex": "#4f4f55"
+        },
+        "$description": "Inactive tabs, labels, the current line number and other secondary text."
+      },
+      "comment": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3569,
+            0.4118,
+            0.4824
+          ],
+          "hex": "#5b697b"
+        },
+        "$description": "Comments and doc blocks, in italic."
+      }
+    },
+    "accent": {
+      "rose": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7373,
+            0.1216,
+            0.3098
+          ],
+          "hex": "#bc1f4f"
+        },
+        "$description": "Keywords, storage and control flow, template braces, headings in prose."
+      },
+      "red": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8275,
+            0.2431,
+            0.051
+          ],
+          "hex": "#d33e0d"
+        },
+        "$description": "Invalid code and deleted lines. It sits far enough from rose that an error never reads as a keyword."
+      },
+      "orange": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5843,
+            0.2824,
+            0.0314
+          ],
+          "hex": "#954808"
+        },
+        "$description": "Numbers, booleans and null. Parameters, in italic."
+      },
+      "yellow": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5569,
+            0.4235,
+            0.0431
+          ],
+          "hex": "#8e6c0b"
+        },
+        "$description": "Strings, and code inside prose."
+      },
+      "emerald": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.051,
+            0.4863,
+            0.349
+          ],
+          "hex": "#0d7c59"
+        },
+        "$description": "Functions and methods, where they are defined and where they are called. Inserted lines."
+      },
+      "cyan": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0745,
+            0.4863,
+            0.5882
+          ],
+          "hex": "#137c96"
+        },
+        "$description": "Built-in types and objects, regular expressions, escapes, tags and attributes."
+      },
+      "blue": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2157,
+            0.3922,
+            0.8039
+          ],
+          "hex": "#3764cd"
+        },
+        "$description": "Classes, types, interfaces and namespaces. Links."
+      },
+      "violet": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4745,
+            0.2353,
+            0.7333
+          ],
+          "hex": "#793cbb"
+        },
+        "$description": "this, self and super, named constants, enum members and type parameters, in italic."
+      }
+    },
+    "core": {
+      "core": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9569,
+            0.2471,
+            0.3686
+          ],
+          "hex": "#f43f5e"
+        },
+        "$description": "The caret and the mark. Never text, and never a fill under text."
+      },
+      "core-fill": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8745,
+            0.1529,
+            0.3059
+          ],
+          "hex": "#df274e"
+        },
+        "$description": "Primary buttons and filled badges with text, always under a white label. Core darkened just enough for white to reach 4.5:1."
+      }
+    },
+    "functional": {
+      "success": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2471,
+            0.5608,
+            0.4196
+          ],
+          "hex": "#3f8f6b"
+        },
+        "$description": "Icons, dots and fills for passed checks, added files and healthy states."
+      },
+      "success-text": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1843,
+            0.4784,
+            0.3412
+          ],
+          "hex": "#2f7a57"
+        },
+        "$description": "Words in a success state, such as a passed test."
+      },
+      "warning": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6588,
+            0.498,
+            0.1804
+          ],
+          "hex": "#a87f2e"
+        },
+        "$description": "Icons, dots and fills for warnings, modified files and states that need a look."
+      },
+      "warning-text": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5412,
+            0.4078,
+            0.1255
+          ],
+          "hex": "#8a6820"
+        },
+        "$description": "Words in a warning state, such as a warning in a build log."
+      },
+      "danger": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7529,
+            0.3137,
+            0.3098
+          ],
+          "hex": "#c0504f"
+        },
+        "$description": "Icons, dots, fills and wavy underlines for errors, failed checks and removed files."
+      },
+      "danger-text": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7529,
+            0.3137,
+            0.3098
+          ],
+          "hex": "#c0504f"
+        },
+        "$description": "Words in an error state, such as an error message."
+      },
+      "focus": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3098,
+            0.3098,
+            0.3333
+          ],
+          "hex": "#4f4f55"
+        },
+        "$description": "The keyboard focus ring. It is neutral on purpose: a coloured ring would read as a state."
+      }
+    },
+    "ansi": {
+      "black": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8745,
+            0.8745,
+            0.8902
+          ],
+          "hex": "#dfdfe3"
+        }
+      },
+      "red": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8275,
+            0.2431,
+            0.051
+          ],
+          "hex": "#d33e0d"
+        }
+      },
+      "green": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.051,
+            0.4863,
+            0.349
+          ],
+          "hex": "#0d7c59"
+        }
+      },
+      "yellow": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5569,
+            0.4235,
+            0.0431
+          ],
+          "hex": "#8e6c0b"
+        }
+      },
+      "blue": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2157,
+            0.3922,
+            0.8039
+          ],
+          "hex": "#3764cd"
+        }
+      },
+      "magenta": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7373,
+            0.1216,
+            0.3098
+          ],
+          "hex": "#bc1f4f"
+        }
+      },
+      "cyan": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0745,
+            0.4863,
+            0.5882
+          ],
+          "hex": "#137c96"
+        }
+      },
+      "white": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0902,
+            0.0902,
+            0.1059
+          ],
+          "hex": "#17171b"
+        }
+      },
+      "bright-black": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3569,
+            0.4118,
+            0.4824
+          ],
+          "hex": "#5b697b"
+        }
+      },
+      "bright-red": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7176,
+            0.2078,
+            0.0353
+          ],
+          "hex": "#b73509"
+        }
+      },
+      "bright-green": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0353,
+            0.4078,
+            0.2941
+          ],
+          "hex": "#09684b"
+        }
+      },
+      "bright-yellow": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4745,
+            0.3608,
+            0.0314
+          ],
+          "hex": "#795c08"
+        }
+      },
+      "bright-blue": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1412,
+            0.3137,
+            0.7412
+          ],
+          "hex": "#2450bd"
+        }
+      },
+      "bright-magenta": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6353,
+            0.0392,
+            0.2549
+          ],
+          "hex": "#a20a41"
+        }
+      },
+      "bright-cyan": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0392,
+            0.4157,
+            0.502
+          ],
+          "hex": "#0a6a80"
+        }
+      },
+      "bright-white": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "hex": "#000000"
+        }
+      }
+    }
+  }
+}

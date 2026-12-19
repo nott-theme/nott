@@ -1,0 +1,33 @@
+{
+  "name": "@nott-theme/palette",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The NOTT theme palette: Nótt and Dagr, for editors and terminals.",
+  "homepage": "https://nottlab.org/theme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nott-theme/nott.git"
+  },
+  "bugs": "https://github.com/nott-theme/nott/issues",
+  "license": "MIT",
+  "author": "NOTT (https://nottlab.org)",
+  "keywords": ["theme", "color-scheme", "palette", "dark-theme", "light-theme", "design-tokens"],
+  "type": "module",
+  "files": ["palette"],
+  "exports": {
+    "./palette.json": "./palette/palette.json",
+    "./css": "./palette/css/nott.css",
+    "./scss": "./palette/scss/_nott.scss",
+    "./less": "./palette/less/nott.less",
+    "./tailwind": "./palette/tailwind/preset.cjs",
+    "./tailwind.css": "./palette/tailwind/theme.css",
+    "./tokens/*": "./palette/tokens/*"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check"
+  }
+}

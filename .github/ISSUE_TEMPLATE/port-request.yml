@@ -1,0 +1,44 @@
+name: Port request
+description: Ask for NOTT theme in an app that has no port yet, or offer to build one.
+title: "Port: "
+labels: ["port"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the ports table in the README first. One app per request.
+  - type: input
+    id: app
+    attributes:
+      label: App
+      description: The app's name and website.
+      placeholder: Helix, https://helix-editor.com
+    validations:
+      required: true
+  - type: input
+    id: docs
+    attributes:
+      label: Theme documentation
+      description: A link to the app's documentation on themes or colour schemes, if it has any.
+  - type: dropdown
+    id: builder
+    attributes:
+      label: Who builds it
+      options:
+        - I want to build and maintain it
+        - I can help build it, but not maintain it
+        - I am asking for someone else to build it
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Limits
+      description: Anything in the app that limits a port, such as no italics, a fixed number of colours or no light themes.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: The app is not in the ports table, and no open issue asks for it.
+          required: true

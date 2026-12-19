@@ -1,0 +1,164 @@
+[
+  {
+    "slug": "nott",
+    "name": "NOTT theme",
+    "group": "Hub",
+    "folder": "nott",
+    "description": "NOTT theme palette and spec",
+    "homepage": "https://nottlab.org/theme",
+    "topics": ["theme", "color-scheme", "dark-theme", "light-theme", "palette", "nott"]
+  },
+  {
+    "slug": "wallpapers",
+    "name": "Wallpapers",
+    "group": "Wallpapers",
+    "folder": "wallpapers",
+    "description": "NOTT theme wallpapers",
+    "homepage": "https://nottlab.org/theme",
+    "topics": ["theme", "color-scheme", "dark-theme", "light-theme", "wallpapers", "nott"]
+  },
+  {
+    "slug": "vscode",
+    "name": "Visual Studio Code",
+    "group": "Editors",
+    "folder": "vscode",
+    "description": "NOTT theme for Visual Studio Code",
+    "homepage": "https://nottlab.org/theme",
+    "topics": ["theme", "color-scheme", "dark-theme", "light-theme", "vscode", "nott"]
+  },
+  {
+    "slug": "neovim",
+    "name": "Neovim",
+    "group": "Editors",
+    "folder": "neovim",
+    "description": "NOTT theme for Neovim",
+    "homepage": "https://nottlab.org/theme",
+    "topics": ["theme", "color-scheme", "dark-theme", "light-theme", "neovim", "nott"]
+  },
+  {
+    "slug": "zed",
+    "name": "Zed",
+    "group": "Editors",
+    "folder": "zed",
+    "description": "NOTT theme for Zed",
+    "homepage": "https://nottlab.org/theme",
+    "topics": ["theme", "color-scheme", "dark-theme", "light-theme", "zed", "nott"]
+  },
+  {
+    "slug": "sublime-text",
+    "name": "Sublime Text",
+    "group": "Editors",
+    "folder": "sublime-text",
+    "description": "NOTT theme for Sublime Text",
+    "homepage": "https://nottlab.org/theme",
+    "topics": ["theme", "color-scheme", "dark-theme", "light-theme", "sublime-text", "nott"]
+  },
+  {
+    "slug": "ghostty",
+    "name": "Ghostty",
+    "group": "Terminals",
+    "folder": "ghostty",
+    "description": "NOTT theme for Ghostty",
+    "homepage": "https://nottlab.org/theme",
+    "topics": ["theme", "color-scheme", "dark-theme", "light-theme", "ghostty", "nott"]
+  },
+  {
+    "slug": "iterm2",
+    "name": "iTerm2",
+    "group": "Terminals",
+    "folder": "iterm",
+    "description": "NOTT theme for iTerm2",
+    "homepage": "https://nottlab.org/theme",
+    "topics": ["theme", "color-scheme", "dark-theme", "light-theme", "iterm2", "nott"]
+  },
+  {
+    "slug": "terminal-app",
+    "name": "Terminal.app",
+    "group": "Terminals",
+    "folder": "terminal-app",
+    "description": "NOTT theme for Terminal.app",
+    "homepage": "https://nottlab.org/theme",
+    "topics": ["theme", "color-scheme", "dark-theme", "light-theme", "terminal-app", "nott"]
+  },
+  {
+    "slug": "wezterm",
+    "name": "WezTerm",
+    "group": "Terminals",
+    "folder": "wezterm",
+    "description": "NOTT theme for WezTerm",
+    "homepage": "https://nottlab.org/theme",
+    "topics": ["theme", "color-scheme", "dark-theme", "light-theme", "wezterm", "nott"]
+  },
+  {
+    "slug": "kitty",
+    "name": "kitty",
+    "group": "Terminals",
+    "folder": "kitty",
+    "description": "NOTT theme for kitty",
+    "homepage": "https://nottlab.org/theme",
+    "topics": ["theme", "color-scheme", "dark-theme", "light-theme", "kitty", "nott"]
+  },
+  {
+    "slug": "alacritty",
+    "name": "Alacritty",
+    "group": "Terminals",
+    "folder": "alacritty",
+    "description": "NOTT theme for Alacritty",
+    "homepage": "https://nottlab.org/theme",
+    "topics": ["theme", "color-scheme", "dark-theme", "light-theme", "alacritty", "nott"]
+  },
+  {
+    "slug": "windows-terminal",
+    "name": "Windows Terminal",
+    "group": "Terminals",
+    "folder": "windows-terminal",
+    "description": "NOTT theme for Windows Terminal",
+    "homepage": "https://nottlab.org/theme",
+    "topics": ["theme", "color-scheme", "dark-theme", "light-theme", "windows-terminal", "nott"]
+  },
+  {
+    "slug": "warp",
+    "name": "Warp",
+    "group": "Terminals",
+    "folder": "warp",
+    "description": "NOTT theme for Warp",
+    "homepage": "https://nottlab.org/theme",
+    "topics": ["theme", "color-scheme", "dark-theme", "light-theme", "warp", "nott"]
+  },
+  {
+    "slug": "telegram-macos",
+    "name": "Telegram for macOS",
+    "group": "Telegram",
+    "folder": "telegram-macos",
+    "description": "NOTT theme for Telegram on macOS",
+    "homepage": "https://nottlab.org/theme",
+    "topics": ["theme", "color-scheme", "dark-theme", "light-theme", "telegram", "nott"]
+  },
+  {
+    "slug": "telegram-desktop",
+    "name": "Telegram Desktop for Windows and Linux",
+    "group": "Telegram",
+    "folder": "telegram-desktop",
+    "description": "NOTT theme for Telegram Desktop",
+    "homepage": "https://nottlab.org/theme",
+    "topics": ["theme", "color-scheme", "dark-theme", "light-theme", "telegram", "nott"]
+  },
+  {
+    "slug": "telegram-ios",
+    "name": "Telegram for iOS",
+    "group": "Telegram",
+    "folder": "telegram-ios",
+    "description": "NOTT theme for Telegram on iOS",
+    "homepage": "https://nottlab.org/theme",
+    "topics": ["theme", "color-scheme", "dark-theme", "light-theme", "telegram", "nott"]
+  },
+  {
+    "slug": "telegram-android",
+    "name": "Telegram for Android",
+    "group": "Telegram",
+    "folder": "telegram-android",
+    "description": "NOTT theme for Telegram on Android",
+    "homepage": "https://nottlab.org/theme",
+    "topics": ["theme", "color-scheme", "dark-theme", "light-theme", "telegram", "nott"]
+  }
+]

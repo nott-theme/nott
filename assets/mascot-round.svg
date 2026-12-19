@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title desc">
+  <title id="title">Nótt</title>
+  <desc id="desc">A night-shift crew member with a tilted CRT head, one rose caret eye and one closed in a wink and a rose-lined work jacket.</desc>
+  <defs>
+    <clipPath id="portrait">
+      <circle cx="256" cy="256" r="239"/>
+    </clipPath>
+  </defs>
+  <circle id="rim" cx="256" cy="256" r="244" fill="#686870"/>
+  <g clip-path="url(#portrait)">
+    <circle cx="256" cy="256" r="240" fill="#37324E"/>
+
+    <g id="cable" fill="#000000">
+      <path d="M111 260 Q105 265 106 273 Q96 275 98 287 Q89 292 94 303
+               Q88 312 96 320 Q95 331 106 334 Q109 344 120 343
+               Q126 350 136 347 Q145 354 157 344 L151 326
+               Q142 322 136 326 Q132 322 127 324 Q125 320 121 320
+               Q121 314 116 313 Q118 308 115 304 Q119 300 117 295
+               Q123 293 122 287 L133 278 Z"/>
+    </g>
+
+    <g id="jacket">
+      <path fill="#1E1E21" d="M62 446 L105 386 Q130 372 154 360 L138 315
+               Q175 295 221 301 L355 324 L408 349 L369 387 L395 402
+               L427 468 L348 510 H131 Z"/>
+      <path fill="#2B2B2F" d="M93 450 L123 402 Q153 387 176 379 L198 388
+               C158 359 149 350 138 315 L196 338
+               Q220 377 261 420 Q241 416 213 402 Q232 420 255 433 L291 424
+               V512 H205 L190 454 L173 416 L153 453 L131 479 Z
+               M293 447 L330 415 L349 407 L382 415 L373 444 L384 492 L293 512 Z"/>
+      <path id="neck" fill="#BABAC0" d="M228 301 L287 316 L281 373 L273 380 L263 351 L225 340 Z"/>
+      <path fill="#151517" d="M282.3 361 L303 373 L290 418 L273 379 L281 373 Z"/>
+      <g id="lining">
+        <path fill="#FD86A6" d="M138 315 Q164 302 194 299 Q168 305 174 313
+                 C180 321 232 333 266 345 Q280 381 291 419
+                 L287 419 L255 360 Q188 352 138 315 Z
+                 M290 419 Q298 383 309 349 Q334 334 361 327 L408 349
+                 Q370 364 330 381 Q311 399 294 419 Z"/>
+        <path fill="#F43F5E" d="M171 303 Q181 300 194 299 Q177 303 173 310 Z
+                 M290 419 Q298 383 309 349 Q333 334 351 331 L366 342
+                 Q343 351 321 365 Z"/>
+      </g>
+      <g id="zipper">
+        <path fill="#BABAC0" d="M287 451 H296 V500 H287 Z"/>
+        <path fill="#686870" d="M287 451 H296 V461 H287 Z"/>
+        <rect x="286" y="435" width="11" height="16" fill="#1E1E21"/>
+        <path fill="#BABAC0" fill-rule="evenodd" d="M286 421 H297 Q300 421 300 425
+                 L302 451 Q302 456 298 456 H285 Q281 456 281 451 L283 425
+                 Q283 421 286 421 Z M288 438 Q288 436 290 436 H293 Q295 436 295 438
+                 L296 448 Q296 450 294 450 H289 Q287 450 287 448 Z"/>
+        <rect x="287" y="423" width="9" height="11" rx="4" fill="#686870"/>
+        <rect x="287" y="416" width="9" height="13" rx="4" fill="#BABAC0"/>
+      </g>
+    </g>
+
+    <g id="monitor">
+      <path id="housing" fill="#BABAC0" d="M211 65 C190 65 159 80 149 93
+               Q142 102 131 130 Q117 139 100 153 Q93 159 91 169
+               Q85 203 84 240 Q84 251 90 256 Q102 266 120 276
+               Q123 287 135 291 C185 305 303 332 347 333 Q369 333 386 326
+               L410 151 Z"/>
+      <path id="rear-recess" fill="#686870" d="M90 256 L121 245 Q119 266 120 276 Q101 266 90 256 Z"/>
+      <path id="vents" fill="#151517" d="M101 169 L132 154 L131 162 L100 177 Z
+               M99 185 L130 170 L129 178 L98 193 Z
+               M98 201 L129 186 L128 194 L97 209 Z
+               M96 217 L127 202 L126 210 L95 225 Z"/>
+      <path id="bezel" fill="#ECECF0" d="M183 88 Q188 61 219 65
+               C272 73 366 102 412 129 Q430 139 426 161
+               Q415 237 401 308 Q398 322 386 326
+               Q290 308 180 282 Q159 277 160 254 Q163 186 183 88 Z"/>
+      <path id="recess" fill="#686870" d="M213 110 Q216 92 232 95
+               Q334 114 400 144 Q411 149 408 164 L386 290
+               Q383 303 369 301 L213 222 Z"/>
+      <path id="screen" fill="#151517" d="M213 110 Q220 103 232 105
+               Q323 122 394 149 Q403 153 401 165 Q392 228 380 287
+               Q378 300 369 301 Q292 286 204 263 Q190 260 192 243
+               Q198 184 213 110 Z"/>
+      <g id="face" transform="rotate(12.8 318 208)">
+        <rect id="caret-eye" x="288" y="178" width="15" height="60" rx="4" fill="#F43F5E"/>
+        <path id="closed-eye" d="M326 214 Q345 190 364 214" fill="none" stroke="#F43F5E" stroke-width="12" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+</svg>

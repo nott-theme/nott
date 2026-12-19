@@ -1,0 +1,32 @@
+GIMP Palette
+Name: NOTT Dagr
+Columns: 6
+# NOTT theme 0.1.0, https://nottlab.org/theme
+# Built by scripts/build.mjs from palette/palette.json. Edit the source, not this file.
+# MIT licence. Copyright (c) 2026 NOTT.
+243 243 246	Night
+255 255 255	Base
+249 249 250	Raised
+223 223 227	Line
+224 219 252	Selection
+136 136 144	Muted
+ 23  23  27	Foreground
+ 79  79  85	Foreground 2
+ 91 105 123	Comment
+188  31  79	Rose
+211  62  13	Red
+149  72   8	Orange
+142 108  11	Yellow
+ 13 124  89	Emerald
+ 19 124 150	Cyan
+ 55 100 205	Blue
+121  60 187	Violet
+244  63  94	Core
+223  39  78	Core fill
+ 63 143 107	Success
+ 47 122  87	Success text
+168 127  46	Warning
+138 104  32	Warning text
+192  80  79	Danger
+192  80  79	Danger text
+ 79  79  85	Focus

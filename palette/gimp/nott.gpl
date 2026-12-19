@@ -1,0 +1,32 @@
+GIMP Palette
+Name: NOTT Nótt
+Columns: 6
+# NOTT theme 0.1.0, https://nottlab.org/theme
+# Built by scripts/build.mjs from palette/palette.json. Edit the source, not this file.
+# MIT licence. Copyright (c) 2026 NOTT.
+  0   0   0	Night
+ 21  21  23	Base
+ 30  30  33	Raised
+ 43  43  47	Line
+ 55  50  78	Selection
+104 104 112	Muted
+236 236 240	Foreground
+186 186 192	Foreground 2
+130 143 161	Comment
+253 134 166	Rose
+253 125  85	Red
+253 166 111	Orange
+246 215 104	Yellow
+113 229 172	Emerald
+ 97 237 237	Cyan
+153 193 253	Blue
+158 149 252	Violet
+244  63  94	Core
+223  39  78	Core fill
+125 211 168	Success
+125 211 168	Success text
+240 195 106	Warning
+240 195 106	Warning text
+255 138 138	Danger
+255 138 138	Danger text
+186 186 192	Focus
