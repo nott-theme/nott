@@ -27,12 +27,15 @@ const ACCENTS = group('accent');
 
 // The thresholds the build enforces. SPEC.md prints them from here.
 const RULES = {
-  accent: { dark: 7, light: 4.5 },
+  // The accent floor of each variant: AAA on the black of Nótt, AA on the lighter grounds.
+  accent: { nott: 7, rokkr: 4.5, dagr: 4.5 },
   comment: 4.5,
   text: 7,
   statusText: 4.5,
   label: 4.5,
   nonText: 3,
+  // Every ANSI slot but 0, which is Line and stays near the ground on purpose.
+  ansi: 4.5,
 };
 // The label colour on Core fill.
 const WHITE = '#FFFFFF';
@@ -124,6 +127,9 @@ const nameOf = (k) => src.tokens[k].name;
 const variantName = (v) => src.variants[v].name;
 const colors = (v) => src.variants[v].colors;
 const pairName = (p) => `${nameOf(p.a)} and ${nameOf(p.b)}`;
+// "Nótt", "Nótt and Dagr", "Nótt, Rökkr and Dagr".
+const listOf = (words) => (words.length < 2 ? words.join('') : `${words.slice(0, -1).join(', ')} and ${words.at(-1)}`);
+const namesWhere = (test) => listOf(VARIANTS.filter(test).map(variantName));
 
 const HEADER_LINES = [
   `NOTT theme ${VERSION}, ${HOME}`,
@@ -159,7 +165,8 @@ for (const v of VARIANTS) {
   const V = src.variants[v];
   const C = V.colors;
   const label = V.name;
-  const min = RULES.accent[V.appearance];
+  const min = RULES.accent[v];
+  if (min === undefined) fail(`${label}: RULES.accent in scripts/build.mjs has no floor for ${v}`);
 
   for (const k of ACCENTS) {
     const r = contrast(C[k], C.base);
@@ -186,6 +193,10 @@ for (const v of VARIANTS) {
 
   for (const [i, k] of Object.entries(ANSI_SOURCE)) {
     if (V.ansi[i] !== C[k]) fail(`${label}: ANSI ${i} (${ANSI[i]}) is ${V.ansi[i]}, expected ${k} ${C[k]}`);
+  }
+  for (let i = 1; i < 16; i++) {
+    const r = contrast(V.ansi[i], C.base);
+    if (r < RULES.ansi) fail(`${label}: ANSI ${i} (${ANSI[i]}) ${V.ansi[i]} is ${r.toFixed(2)}:1 on base, needs ${RULES.ansi}:1`);
   }
   for (let i = 0; i < 8; i++) {
     const [n, b] = [luminance(V.ansi[i]), luminance(V.ansi[i + 8])];
@@ -259,10 +270,12 @@ const cssBlock = (v, indent = '  ') => {
   src.variants[v].ansi.forEach((h, i) => lines.push(`--nott-ansi-${i}: ${h};`));
   return lines.map((l) => indent + l).join('\n');
 };
+const OTHERS = VARIANTS.filter((v) => v !== 'nott' && v !== 'dagr');
 emit(
   'palette/css/nott.css',
   `${blockComment()}
-/* Nótt is the default. Dagr follows a light system setting unless data-theme is set. */
+/* Nótt is the default. Dagr follows a light system setting unless data-theme is set.
+   ${OTHERS.map((v) => `${variantName(v)} is chosen with data-theme="${v}".`).join(' ')} */
 :root,
 [data-theme="nott"] {
 ${cssBlock('nott')}
@@ -273,7 +286,11 @@ ${cssBlock('nott')}
 ${cssBlock('dagr', '    ')}
   }
 }
-
+${OTHERS.map((v) => `
+[data-theme="${v}"] {
+${cssBlock(v)}
+}
+`).join('')}
 [data-theme="dagr"] {
 ${cssBlock('dagr')}
 }
@@ -474,7 +491,7 @@ emit('assets/mascot-round.svg', mascot.replace(BACKDROP, ''));
   </svg>
   <g font-family="Geist, Inter, 'Helvetica Neue', Arial, sans-serif">
     <text x="584" y="296" fill="${N.fg}" font-size="104" font-weight="600" letter-spacing="-3">NOTT theme</text>
-    <text x="588" y="372" fill="${N.fg2}" font-size="40">Nótt and Dagr</text>
+    <text x="588" y="372" fill="${N.fg2}" font-size="40">${listOf(VARIANTS.map(variantName))}</text>
     ${bars}
     <text x="588" y="508" fill="${N.comment}" font-size="28">nottlab.org/theme</text>
   </g>
@@ -521,7 +538,11 @@ docBlocks['spec-current-line'] = table(
 docBlocks['spec-ansi'] = table(
   ['Slot', 'Name', ...VARIANTS.map(variantName), 'Source'],
   ANSI.map((name, i) => {
-    const base = ANSI_SOURCE[i] ? nameOf(ANSI_SOURCE[i]) : i < 15 ? `${nameOf(ANSI_SOURCE[i - 8])}, one step stronger` : 'Pure white on Nótt, pure black on Dagr';
+    const base = ANSI_SOURCE[i]
+      ? nameOf(ANSI_SOURCE[i])
+      : i < 15
+        ? `${nameOf(ANSI_SOURCE[i - 8])}, one step stronger`
+        : `Pure white on ${namesWhere((v) => src.variants[v].appearance === 'dark')}, pure black on ${namesWhere((v) => src.variants[v].appearance === 'light')}`;
     return [String(i), name, ...VARIANTS.map((v) => `${sw(v, `ansi-${i}`)} \`${src.variants[v].ansi[i]}\``), base];
   }),
 );
@@ -567,14 +588,17 @@ const portTables = PORT_GROUPS.map((g) => {
 docBlocks['readme-ports'] = portTables;
 docBlocks['spec-ports'] = portTables;
 
+const floors = [...new Set(VARIANTS.map((v) => RULES.accent[v]))].sort((a, b) => b - a);
+const bases = (names) => (names.includes(' and ') ? `the bases of ${names}` : `the base of ${names}`);
 docBlocks['spec-rules'] = [
-  `- Every accent reaches ${RULES.accent.dark}:1 on the base of a dark variant and ${RULES.accent.light}:1 on the base of a light one.`,
+  `- Every accent reaches ${listOf(floors.map((f) => `${f}:1 on ${bases(namesWhere((v) => RULES.accent[v] === f))}`))}.`,
   `- Comments reach ${RULES.comment}:1 on the base in every variant.`,
   `- Foreground reaches ${RULES.text}:1 on the base, on the current line and on the selection.`,
   `- The text versions of Success, Warning and Danger reach ${RULES.statusText}:1 on the base in every variant.`,
   `- A white label reaches ${RULES.label}:1 on Core fill.`,
   `- Core, Core fill, the functional colours and the focus ring reach ${RULES.nonText}:1 on night, base and raised, the minimum for parts of an interface that are not text.`,
   '- ANSI slots 0 to 8 equal the palette colours they stand for, and each bright slot is lighter than its normal slot on a dark variant and darker on a light one.',
+  `- ANSI slots 1 to 15 reach ${RULES.ansi}:1 on the base in every variant. Slot 0 is Line and stays near the ground.`,
   '- No TextMate scope appears in two syntax rules.',
   '- Every repository in `release/repos.json` has a unique slug, a description that starts with NOTT theme, the theme page as its homepage, and valid GitHub topics.',
 ].join('\n');

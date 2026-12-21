@@ -17,20 +17,20 @@ Open a [port request](https://github.com/nott-theme/nott/issues/new?template=por
 ### Checklist
 
 - [ ] The repository is named `nott-theme/<app>`, in lower case with hyphens: `vscode`, `terminal-app`, `windows-terminal`.
-- [ ] Both variants are included, named NOTT Nótt and NOTT Dagr (NOTT Nott where the app cannot show the accent), with the file names `nott` and `dagr`.
+- [ ] All three variants are included, named NOTT Nótt, NOTT Rökkr and NOTT Dagr (NOTT Nott and NOTT Rokkr where the app cannot show the accents), with the file names `nott`, `rokkr` and `dagr`.
 - [ ] Every colour comes from [`palette/palette.json`](palette/palette.json). Transparency is allowed where the app needs it; new colours are not.
 - [ ] Syntax follows the [rules in the spec](SPEC.md#syntax). If the app has its own token types, each one maps to the role it covers.
 - [ ] The interface follows [Making a port](SPEC.md#making-a-port): Base for the editor, Night for the frame, Core only for the caret, and Core fill with a white label for primary buttons.
 - [ ] Terminal ports set all 16 ANSI colours, the cursor and the selection, and do not brighten bold text.
 - [ ] [`samples/watch.ts`](samples/watch.ts) shows every colour listed under [Test file](SPEC.md#test-file).
 - [ ] The README is [`template/README.md`](template/README.md) with the placeholders filled in and nothing else changed except the install steps.
-- [ ] `screenshot.png` shows the test file in both variants, Nótt on the left and Dagr on the right.
+- [ ] `screenshot.png` shows the test file in the three variants, Nótt, Rökkr and Dagr from left to right.
 - [ ] The install steps were tested on a clean profile or a fresh install of the app.
 - [ ] `LICENSE` is MIT with the line `Copyright (c) 2026 NOTT`.
 
 ### Screenshots
 
-Take them with the test file open, a monospace font at 14 px or the app's default, and no panels or plugins beyond what the app shows on a fresh install. Save one PNG with both variants side by side, at 2x, under 1 MB.
+Take them with the test file open, a monospace font at 14 px or the app's default, and no panels or plugins beyond what the app shows on a fresh install. Save one PNG with the three variants side by side, at 2x, under 1 MB.
 
 ## Building
 

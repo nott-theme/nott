@@ -11,10 +11,10 @@
 <h1 align="center">NOTT theme for {{App}}</h1>
 
 <p align="center">
-  Nótt and Dagr, the dark and light variants of <a href="https://github.com/nott-theme/nott">NOTT theme</a>, for {{App}}.
+  Nótt, Rökkr and Dagr, the dark, graphite and light variants of <a href="https://github.com/nott-theme/nott">NOTT theme</a>, for {{App}}.
 </p>
 
-![NOTT theme for {{App}}: Nótt on the left, Dagr on the right](screenshot.png)
+![NOTT theme for {{App}}: Nótt, Rökkr and Dagr from left to right](screenshot.png)
 
 ## Install
 
@@ -22,7 +22,7 @@
 
 ## Manual install
 
-<!-- Numbered steps from download to selecting NOTT Nótt or NOTT Dagr, with the exact paths for each operating system. -->
+<!-- Numbered steps from download to selecting NOTT Nótt, NOTT Rökkr or NOTT Dagr, with the exact paths for each operating system. -->
 
 ## Contributing
 

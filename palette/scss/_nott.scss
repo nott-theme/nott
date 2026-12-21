@@ -1,4 +1,4 @@
-// NOTT theme 0.1.0, https://nottlab.org/theme
+// NOTT theme 0.2.0, https://nottlab.org/theme
 // Built by scripts/build.mjs from palette/palette.json. Edit the source, not this file.
 // MIT licence. Copyright (c) 2026 NOTT.
 
@@ -58,6 +58,64 @@ $nott: (
   "danger": $nott-danger,
   "danger-text": $nott-danger-text,
   "focus": $nott-focus,
+);
+
+// Rökkr
+$rokkr-night: #181818;
+$rokkr-base: #242424;
+$rokkr-raised: #2A2A2A;
+$rokkr-line: #363636;
+$rokkr-selection: #423C5D;
+$rokkr-muted: #747474;
+$rokkr-fg: #EEEEEE;
+$rokkr-fg2: #C2C2C2;
+$rokkr-comment: #8F9CAE;
+$rokkr-rose: #FD86A6;
+$rokkr-red: #FD7D55;
+$rokkr-orange: #FDA66F;
+$rokkr-yellow: #F6D768;
+$rokkr-emerald: #71E5AC;
+$rokkr-cyan: #61EDED;
+$rokkr-blue: #99C1FD;
+$rokkr-violet: #9E95FC;
+$rokkr-core: #F43F5E;
+$rokkr-core-fill: #DF274E;
+$rokkr-success: #7DD3A8;
+$rokkr-success-text: #7DD3A8;
+$rokkr-warning: #F0C36A;
+$rokkr-warning-text: #F0C36A;
+$rokkr-danger: #FF8A8A;
+$rokkr-danger-text: #FF8A8A;
+$rokkr-focus: #C2C2C2;
+$rokkr-ansi: (#363636, #FD7D55, #71E5AC, #F6D768, #99C1FD, #FD86A6, #61EDED, #EEEEEE, #8F9CAE, #FD9C7E, #7DF9BC, #FEEBA7, #B6D3FE, #FDA5BA, #7DFEFE, #FFFFFF);
+
+$rokkr: (
+  "night": $rokkr-night,
+  "base": $rokkr-base,
+  "raised": $rokkr-raised,
+  "line": $rokkr-line,
+  "selection": $rokkr-selection,
+  "muted": $rokkr-muted,
+  "fg": $rokkr-fg,
+  "fg2": $rokkr-fg2,
+  "comment": $rokkr-comment,
+  "rose": $rokkr-rose,
+  "red": $rokkr-red,
+  "orange": $rokkr-orange,
+  "yellow": $rokkr-yellow,
+  "emerald": $rokkr-emerald,
+  "cyan": $rokkr-cyan,
+  "blue": $rokkr-blue,
+  "violet": $rokkr-violet,
+  "core": $rokkr-core,
+  "core-fill": $rokkr-core-fill,
+  "success": $rokkr-success,
+  "success-text": $rokkr-success-text,
+  "warning": $rokkr-warning,
+  "warning-text": $rokkr-warning-text,
+  "danger": $rokkr-danger,
+  "danger-text": $rokkr-danger-text,
+  "focus": $rokkr-focus,
 );
 
 // Dagr
@@ -120,5 +178,6 @@ $dagr: (
 
 $nott-theme: (
   "nott": $nott,
+  "rokkr": $rokkr,
   "dagr": $dagr,
 );

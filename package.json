@@ -1,8 +1,8 @@
 {
   "name": "@nott-theme/palette",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
-  "description": "The NOTT theme palette: Nótt and Dagr, for editors and terminals.",
+  "description": "The NOTT theme palette: Nótt, Rökkr and Dagr, for editors and terminals.",
   "homepage": "https://nottlab.org/theme",
   "repository": {
     "type": "git",

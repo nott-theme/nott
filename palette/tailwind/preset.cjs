@@ -1,4 +1,4 @@
-// NOTT theme 0.1.0, https://nottlab.org/theme
+// NOTT theme 0.2.0, https://nottlab.org/theme
 // Built by scripts/build.mjs from palette/palette.json. Edit the source, not this file.
 // MIT licence. Copyright (c) 2026 NOTT.
 
@@ -35,6 +35,34 @@ module.exports = {
           danger: '#FF8A8A',
           'danger-text': '#FF8A8A',
           focus: '#BABAC0',
+        },
+        rokkr: {
+          night: '#181818',
+          base: '#242424',
+          raised: '#2A2A2A',
+          line: '#363636',
+          selection: '#423C5D',
+          muted: '#747474',
+          fg: '#EEEEEE',
+          fg2: '#C2C2C2',
+          comment: '#8F9CAE',
+          rose: '#FD86A6',
+          red: '#FD7D55',
+          orange: '#FDA66F',
+          yellow: '#F6D768',
+          emerald: '#71E5AC',
+          cyan: '#61EDED',
+          blue: '#99C1FD',
+          violet: '#9E95FC',
+          core: '#F43F5E',
+          'core-fill': '#DF274E',
+          success: '#7DD3A8',
+          'success-text': '#7DD3A8',
+          warning: '#F0C36A',
+          'warning-text': '#F0C36A',
+          danger: '#FF8A8A',
+          'danger-text': '#FF8A8A',
+          focus: '#C2C2C2',
         },
         dagr: {
           night: '#F3F3F6',

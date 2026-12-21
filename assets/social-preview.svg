@@ -87,7 +87,7 @@
   </svg>
   <g font-family="Geist, Inter, 'Helvetica Neue', Arial, sans-serif">
     <text x="584" y="296" fill="#ECECF0" font-size="104" font-weight="600" letter-spacing="-3">NOTT theme</text>
-    <text x="588" y="372" fill="#BABAC0" font-size="40">Nótt and Dagr</text>
+    <text x="588" y="372" fill="#BABAC0" font-size="40">Nótt, Rökkr and Dagr</text>
     <rect x="588" y="428" width="58" height="10" rx="5" fill="#FD86A6"/>
     <rect x="658" y="428" width="58" height="10" rx="5" fill="#FD7D55"/>
     <rect x="728" y="428" width="58" height="10" rx="5" fill="#FDA66F"/>

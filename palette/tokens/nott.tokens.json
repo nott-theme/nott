@@ -1,5 +1,5 @@
 {
-  "$description": "NOTT theme 0.1.0, Nótt (dark). https://nottlab.org/theme",
+  "$description": "NOTT theme 0.2.0, Nótt (dark). https://nottlab.org/theme",
   "nott": {
     "$type": "color",
     "ui": {

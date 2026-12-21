@@ -1,5 +1,5 @@
 /*
- * NOTT theme 0.1.0, https://nottlab.org/theme
+ * NOTT theme 0.2.0, https://nottlab.org/theme
  * Built by scripts/build.mjs from palette/palette.json. Edit the source, not this file.
  * MIT licence. Copyright (c) 2026 NOTT.
  */
@@ -32,6 +32,33 @@
   --color-nott-danger: #FF8A8A;
   --color-nott-danger-text: #FF8A8A;
   --color-nott-focus: #BABAC0;
+
+  --color-rokkr-night: #181818;
+  --color-rokkr-base: #242424;
+  --color-rokkr-raised: #2A2A2A;
+  --color-rokkr-line: #363636;
+  --color-rokkr-selection: #423C5D;
+  --color-rokkr-muted: #747474;
+  --color-rokkr-fg: #EEEEEE;
+  --color-rokkr-fg2: #C2C2C2;
+  --color-rokkr-comment: #8F9CAE;
+  --color-rokkr-rose: #FD86A6;
+  --color-rokkr-red: #FD7D55;
+  --color-rokkr-orange: #FDA66F;
+  --color-rokkr-yellow: #F6D768;
+  --color-rokkr-emerald: #71E5AC;
+  --color-rokkr-cyan: #61EDED;
+  --color-rokkr-blue: #99C1FD;
+  --color-rokkr-violet: #9E95FC;
+  --color-rokkr-core: #F43F5E;
+  --color-rokkr-core-fill: #DF274E;
+  --color-rokkr-success: #7DD3A8;
+  --color-rokkr-success-text: #7DD3A8;
+  --color-rokkr-warning: #F0C36A;
+  --color-rokkr-warning-text: #F0C36A;
+  --color-rokkr-danger: #FF8A8A;
+  --color-rokkr-danger-text: #FF8A8A;
+  --color-rokkr-focus: #C2C2C2;
 
   --color-dagr-night: #F3F3F6;
   --color-dagr-base: #FFFFFF;

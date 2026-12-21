@@ -1,0 +1,32 @@
+GIMP Palette
+Name: NOTT Rökkr
+Columns: 6
+# NOTT theme 0.2.0, https://nottlab.org/theme
+# Built by scripts/build.mjs from palette/palette.json. Edit the source, not this file.
+# MIT licence. Copyright (c) 2026 NOTT.
+ 24  24  24	Night
+ 36  36  36	Base
+ 42  42  42	Raised
+ 54  54  54	Line
+ 66  60  93	Selection
+116 116 116	Muted
+238 238 238	Foreground
+194 194 194	Foreground 2
+143 156 174	Comment
+253 134 166	Rose
+253 125  85	Red
+253 166 111	Orange
+246 215 104	Yellow
+113 229 172	Emerald
+ 97 237 237	Cyan
+153 193 253	Blue
+158 149 252	Violet
+244  63  94	Core
+223  39  78	Core fill
+125 211 168	Success
+125 211 168	Success text
+240 195 106	Warning
+240 195 106	Warning text
+255 138 138	Danger
+255 138 138	Danger text
+194 194 194	Focus

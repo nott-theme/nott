@@ -5,17 +5,21 @@
 <h1 align="center">NOTT theme</h1>
 
 <p align="center">
-  A dark and a light colour scheme for editors and terminals.<br>
+  A dark, a graphite and a light colour scheme for editors and terminals.<br>
   <a href="https://nottlab.org/theme">nottlab.org/theme</a> · <a href="SPEC.md">Spec</a> · <a href="#ports">Ports</a> · <a href="CONTRIBUTING.md">Contributing</a>
 </p>
 
-NOTT theme is one palette that every port applies the same way. Each colour has one job, so keywords are rose and strings are yellow in every app. All accents reach 7:1 contrast on the dark background and 4.5:1 on the light one, and they stay distinguishable for people with the common forms of colour blindness. This repository holds the palette and the spec that ports follow, with a build script that checks both.
+NOTT theme is one palette that every port applies the same way. Each colour has one job, so keywords are rose and strings are yellow in every app. All accents reach 7:1 contrast on Nótt and 4.5:1 on Rökkr and Dagr, and they stay distinguishable for people with the common forms of colour blindness. This repository holds the palette and the spec that ports follow, with a build script that checks both.
 
 ## Variants
 
 **Nótt** is the dark variant. In Norse myth Nótt is the night. The editor sits on `#151517` inside a black frame.
 
 <p><img src="palette/svg/nott.svg" alt="The Nótt palette: eight accents, comment and text on the top row, interface colours below"></p>
+
+**Rökkr** is the graphite variant. Rökkr is the twilight, the hour between Nótt and Dagr. The editor sits on `#242424` inside a `#181818` frame, the greys of the NOTT console, with Nótt's accents.
+
+<p><img src="palette/svg/rokkr.svg" alt="The Rökkr palette: eight accents, comment and text on the top row, interface colours below"></p>
 
 **Dagr** is the light variant. Dagr is the day, and in the myth he is Nótt's son. The editor is white inside a `#F3F3F6` frame.
 
@@ -50,6 +54,32 @@ The full table, with RGB, OKLCH, ANSI colours and the syntax rules, is in [SPEC.
 | <img src="palette/svg/swatch/nott-core.svg" width="14" height="14" alt=""> Core | `#F43F5E` | Caret |
 | <img src="palette/svg/swatch/nott-core-fill.svg" width="14" height="14" alt=""> Core fill | `#DF274E` | Primary button fill |
 <!-- /build:readme-nott -->
+
+### Rökkr
+
+<!-- build:readme-rokkr -->
+| Colour | Hex | Role |
+| --- | --- | --- |
+| <img src="palette/svg/swatch/rokkr-night.svg" width="14" height="14" alt=""> Night | `#181818` | Window frame |
+| <img src="palette/svg/swatch/rokkr-base.svg" width="14" height="14" alt=""> Base | `#242424` | Editor background |
+| <img src="palette/svg/swatch/rokkr-raised.svg" width="14" height="14" alt=""> Raised | `#2A2A2A` | Current line, popovers |
+| <img src="palette/svg/swatch/rokkr-line.svg" width="14" height="14" alt=""> Line | `#363636` | Dividers |
+| <img src="palette/svg/swatch/rokkr-selection.svg" width="14" height="14" alt=""> Selection | `#423C5D` | Selection |
+| <img src="palette/svg/swatch/rokkr-muted.svg" width="14" height="14" alt=""> Muted | `#747474` | Line numbers |
+| <img src="palette/svg/swatch/rokkr-fg.svg" width="14" height="14" alt=""> Foreground | `#EEEEEE` | Text |
+| <img src="palette/svg/swatch/rokkr-fg2.svg" width="14" height="14" alt=""> Foreground 2 | `#C2C2C2` | Secondary text |
+| <img src="palette/svg/swatch/rokkr-comment.svg" width="14" height="14" alt=""> Comment | `#8F9CAE` | Comments |
+| <img src="palette/svg/swatch/rokkr-rose.svg" width="14" height="14" alt=""> Rose | `#FD86A6` | Keywords, storage |
+| <img src="palette/svg/swatch/rokkr-red.svg" width="14" height="14" alt=""> Red | `#FD7D55` | Errors, deletions |
+| <img src="palette/svg/swatch/rokkr-orange.svg" width="14" height="14" alt=""> Orange | `#FDA66F` | Numbers, parameters |
+| <img src="palette/svg/swatch/rokkr-yellow.svg" width="14" height="14" alt=""> Yellow | `#F6D768` | Strings |
+| <img src="palette/svg/swatch/rokkr-emerald.svg" width="14" height="14" alt=""> Emerald | `#71E5AC` | Functions |
+| <img src="palette/svg/swatch/rokkr-cyan.svg" width="14" height="14" alt=""> Cyan | `#61EDED` | Built-ins, regex, tags |
+| <img src="palette/svg/swatch/rokkr-blue.svg" width="14" height="14" alt=""> Blue | `#99C1FD` | Classes, types |
+| <img src="palette/svg/swatch/rokkr-violet.svg" width="14" height="14" alt=""> Violet | `#9E95FC` | this, self, constants |
+| <img src="palette/svg/swatch/rokkr-core.svg" width="14" height="14" alt=""> Core | `#F43F5E` | Caret |
+| <img src="palette/svg/swatch/rokkr-core-fill.svg" width="14" height="14" alt=""> Core fill | `#DF274E` | Primary button fill |
+<!-- /build:readme-rokkr -->
 
 ### Dagr
 

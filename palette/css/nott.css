@@ -1,10 +1,11 @@
 /*
- * NOTT theme 0.1.0, https://nottlab.org/theme
+ * NOTT theme 0.2.0, https://nottlab.org/theme
  * Built by scripts/build.mjs from palette/palette.json. Edit the source, not this file.
  * MIT licence. Copyright (c) 2026 NOTT.
  */
 
-/* Nótt is the default. Dagr follows a light system setting unless data-theme is set. */
+/* Nótt is the default. Dagr follows a light system setting unless data-theme is set.
+   Rökkr is chosen with data-theme="rokkr". */
 :root,
 [data-theme="nott"] {
   color-scheme: dark;
@@ -98,6 +99,52 @@
     --nott-ansi-14: #0A6A80;
     --nott-ansi-15: #000000;
   }
+}
+
+[data-theme="rokkr"] {
+  color-scheme: dark;
+  --nott-night: #181818;
+  --nott-base: #242424;
+  --nott-raised: #2A2A2A;
+  --nott-line: #363636;
+  --nott-selection: #423C5D;
+  --nott-muted: #747474;
+  --nott-fg: #EEEEEE;
+  --nott-fg2: #C2C2C2;
+  --nott-comment: #8F9CAE;
+  --nott-rose: #FD86A6;
+  --nott-red: #FD7D55;
+  --nott-orange: #FDA66F;
+  --nott-yellow: #F6D768;
+  --nott-emerald: #71E5AC;
+  --nott-cyan: #61EDED;
+  --nott-blue: #99C1FD;
+  --nott-violet: #9E95FC;
+  --nott-core: #F43F5E;
+  --nott-core-fill: #DF274E;
+  --nott-success: #7DD3A8;
+  --nott-success-text: #7DD3A8;
+  --nott-warning: #F0C36A;
+  --nott-warning-text: #F0C36A;
+  --nott-danger: #FF8A8A;
+  --nott-danger-text: #FF8A8A;
+  --nott-focus: #C2C2C2;
+  --nott-ansi-0: #363636;
+  --nott-ansi-1: #FD7D55;
+  --nott-ansi-2: #71E5AC;
+  --nott-ansi-3: #F6D768;
+  --nott-ansi-4: #99C1FD;
+  --nott-ansi-5: #FD86A6;
+  --nott-ansi-6: #61EDED;
+  --nott-ansi-7: #EEEEEE;
+  --nott-ansi-8: #8F9CAE;
+  --nott-ansi-9: #FD9C7E;
+  --nott-ansi-10: #7DF9BC;
+  --nott-ansi-11: #FEEBA7;
+  --nott-ansi-12: #B6D3FE;
+  --nott-ansi-13: #FDA5BA;
+  --nott-ansi-14: #7DFEFE;
+  --nott-ansi-15: #FFFFFF;
 }
 
 [data-theme="dagr"] {

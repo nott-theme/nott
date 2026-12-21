@@ -1,7 +1,7 @@
 GIMP Palette
 Name: NOTT Dagr
 Columns: 6
-# NOTT theme 0.1.0, https://nottlab.org/theme
+# NOTT theme 0.2.0, https://nottlab.org/theme
 # Built by scripts/build.mjs from palette/palette.json. Edit the source, not this file.
 # MIT licence. Copyright (c) 2026 NOTT.
 243 243 246	Night
