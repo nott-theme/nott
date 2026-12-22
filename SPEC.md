@@ -388,6 +388,7 @@ Each port has its own repository under [github.com/nott-theme](https://github.co
 | Neovim | [nott-theme/neovim](https://github.com/nott-theme/neovim) |
 | Zed | [nott-theme/zed](https://github.com/nott-theme/zed) |
 | Sublime Text | [nott-theme/sublime-text](https://github.com/nott-theme/sublime-text) |
+| Obsidian | [nott-theme/obsidian](https://github.com/nott-theme/obsidian) |
 | JetBrains IDEs | Soon |
 
 ### Terminals

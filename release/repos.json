@@ -54,6 +54,15 @@
     "topics": ["theme", "color-scheme", "dark-theme", "light-theme", "sublime-text", "nott"]
   },
   {
+    "slug": "obsidian",
+    "name": "Obsidian",
+    "group": "Editors",
+    "folder": "obsidian",
+    "description": "NOTT theme for Obsidian",
+    "homepage": "https://nottlab.org/theme",
+    "topics": ["theme", "color-scheme", "dark-theme", "light-theme", "obsidian", "obsidian-theme", "nott"]
+  },
+  {
     "slug": "ghostty",
     "name": "Ghostty",
     "group": "Terminals",

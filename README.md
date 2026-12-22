@@ -5,7 +5,7 @@
 <h1 align="center">NOTT theme</h1>
 
 <p align="center">
-  A dark, a graphite and a light colour scheme for editors and terminals.<br>
+  A dark, a graphite and a light colour scheme for editors, terminals, Obsidian and Telegram.<br>
   <a href="https://nottlab.org/theme">nottlab.org/theme</a> · <a href="SPEC.md">Spec</a> · <a href="#ports">Ports</a> · <a href="CONTRIBUTING.md">Contributing</a>
 </p>
 
@@ -135,6 +135,7 @@ Each port lives in its own repository under [github.com/nott-theme](https://gith
 | Neovim | [nott-theme/neovim](https://github.com/nott-theme/neovim) |
 | Zed | [nott-theme/zed](https://github.com/nott-theme/zed) |
 | Sublime Text | [nott-theme/sublime-text](https://github.com/nott-theme/sublime-text) |
+| Obsidian | [nott-theme/obsidian](https://github.com/nott-theme/obsidian) |
 | JetBrains IDEs | Soon |
 
 ### Terminals
